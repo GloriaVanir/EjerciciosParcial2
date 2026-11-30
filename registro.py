@@ -17,3 +17,4 @@ try:
     print("Revisa tu bandeja de entrada o carpeta de spam.")
 except Exception as error:
     print("\nOcurrió un error al registrar:", error)
+    
